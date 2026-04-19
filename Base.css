@@ -1,0 +1,381 @@
+body {
+  background: linear-gradient(135deg, #00FFFF 0%, #1F51FF 100%);
+  min-height: 120vh;
+}
+
+.whole-table{
+    position: relative;
+}
+
+.base1{
+    border: 5px solid yellow;
+    height: 50px;
+    width: 130px;
+    position: absolute;
+    right: 45%;
+}
+
+.Box1{
+    margin-top: 13px;
+}
+
+
+.base2{
+    border: 5px solid yellow;
+    height: 50px;
+    width: 130px;
+    position: absolute;
+    right: 45%;
+    top: 100px;
+}
+
+.Box2{
+    margin-top: 13px;
+}
+
+.base3{
+    border: 5px solid yellow;
+    height: 50px;
+    width: 130px;
+    position: absolute;
+    top: 210px;
+    left: 30px;
+}
+
+.Box3{
+    margin-top: 13px;
+}
+
+.base4{
+    border: 5px solid yellow;
+    height: 50px;
+    width: 130px;
+    position: absolute;
+    top: 310px;
+    left: 30px;
+}
+
+.Box4{
+    margin-top: 13px;
+}
+
+.base5{
+    border: 5px solid yellow;
+    height: 50px;
+    width: 130px;
+    position: absolute;
+    top: 410px;
+    left: 30px;
+}
+
+.Box5{
+    margin-top: 13px;
+}
+
+.base6{
+    border: 5px solid yellow;
+    height: 50px;
+    width: 130px;
+    position: absolute;
+    top: 510px;
+    left: 30px;
+}
+
+.Box6{
+    margin-top: 13px;
+}
+
+
+
+
+.base7{
+    border: 5px solid yellow;
+    height: 50px;
+    width: 130px;
+    position: absolute;
+    left: 230px;
+    top: 210px;
+}
+
+.Box7{
+    margin-top: 13px;
+}
+
+.base8{
+    border: 5px solid yellow;
+    height: 50px;
+    width: 130px;
+    position: absolute;
+    top: 310px;
+    left: 230px;
+}
+
+.Box8{
+    margin-top: 13px;
+}
+
+.base9{
+    border: 5px solid yellow;
+    height: 50px;
+    width: 130px;
+    position: absolute;
+    top: 410px;
+    left: 230px;
+}
+
+.Box9{
+    margin-top: 13px;
+}
+
+.base10{
+    border: 5px solid yellow;
+    height: 50px;
+    width: 130px;
+    position: absolute;
+    top: 510px;
+    left: 230px;
+}
+
+.Box10{
+    margin-top: 13px;
+}
+
+.base11{
+    border: 5px solid yellow;
+    height: 50px;
+    width: 130px;
+    position: absolute;
+    top: 610px;
+    left: 230px;
+}
+
+.Box11{
+    margin-top: 13px;
+}
+
+
+.base12{
+    border: 5px solid yellow;
+    height: 50px;
+    width: 130px;
+    position: absolute;
+    left: 430px;
+    top: 210px;
+}
+
+.Box12{
+    margin-top: 13px;
+}
+
+.base13{
+    border: 5px solid yellow;
+    height: 50px;
+    width: 130px;
+    position: absolute;
+    top: 310px;
+    left: 430px;
+}
+
+.Box13{
+    margin-top: 13px;
+}
+
+.base14{
+    border: 5px solid yellow;
+    height: 50px;
+    width: 130px;
+    position: absolute;
+    top: 410px;
+    left: 430px;
+}
+
+.Box14{
+    margin-top: 13px;
+}
+
+.base15{
+    border: 5px solid yellow;
+    height: 50px;
+    width: 130px;
+    position: absolute;
+    top: 510px;
+    left: 430px;
+}
+
+.Box15{
+    margin-top: 13px;
+}
+
+.base16{
+    border: 5px solid yellow;
+    height: 50px;
+    width: 130px;
+    position: absolute;
+    top: 210px;
+    left: 630px;
+}
+
+.Box16{
+    margin-top: 13px;
+}
+
+
+.base17{
+    border: 5px solid yellow;
+    height: 50px;
+    width: 130px;
+    position: absolute;
+    left: 630px;
+    top: 310px;
+}
+
+.Box17{
+    margin-top: 13px;
+}
+
+.base18{
+    border: 5px solid yellow;
+    height: 50px;
+    width: 130px;
+    position: absolute;
+    top: 410px;
+    left: 630px;
+}
+
+.Box18{
+    margin-top: 13px;
+}
+
+.base19{
+    border: 5px solid yellow;
+    height: 50px;
+    width: 130px;
+    position: absolute;
+    top: 510px;
+    left: 630px;
+}
+
+.Box19{
+    margin-top: 13px;
+}
+
+.base20{
+    border: 5px solid yellow;
+    height: 50px;
+    width: 130px;
+    position: absolute;
+    top: 610px;
+    left: 630px;
+}
+
+.Box20{
+    margin-top: 13px;
+}
+
+
+.base21{
+    border: 5px solid yellow;
+    height: 50px;
+    width: 130px;
+    position: absolute;
+    top: 210px;
+    left: 830px;
+}
+
+.Box21{
+    margin-top: 13px;
+}
+
+.base22{
+    border: 5px solid yellow;
+    height: 50px;
+    width: 130px;
+    position: absolute;
+    top: 310px;
+    left: 830px;
+}
+
+.Box22{
+    margin-top: 13px;
+}
+
+.base23{
+    border: 5px solid yellow;
+    height: 50px;
+    width: 130px;
+    position: absolute;
+    top: 410px;
+    left: 830px;
+}
+
+.Box23{
+    margin-top: 13px;
+}
+
+
+.base24{
+    border: 5px solid yellow;
+    height: 50px;
+    width: 130px;
+    position: absolute;
+    top: 210px;
+    left: 1030px;
+}
+
+.Box24{
+    margin-top: 13px;
+}
+
+
+.base25{
+    border: 5px solid yellow;
+    height: 50px;
+    width: 130px;
+    position: absolute;
+    top: 310px;
+    left: 1030px;
+}
+
+.Box25{
+    margin-top: 13px;
+}
+
+.base26{
+    border: 5px solid yellow;
+    height: 50px;
+    width: 130px;
+    position: absolute;
+    top: 410px;
+    left: 1030px;
+}
+
+.Box26{
+    margin-top: 13px;
+}
+
+.base27{
+    border: 5px solid yellow;
+    height: 50px;
+    width: 130px;
+    position: absolute;
+    top: 510px;
+    left: 1030px;
+}
+
+.Box27{
+    margin-top: 13px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
